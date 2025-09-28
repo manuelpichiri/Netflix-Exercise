@@ -79,6 +79,7 @@ const imgCardNewRelases = [
 function CreateSlide(imgCardsTrandingNow, carouselTrendingNow) {
   for (let i = 0; i < imgCardsTrandingNow.length; i++) {
     const img = document.createElement("img");
+    img.classList.add("img-fluid");
     img.src = imgCardsTrandingNow[i].imgsPath;
     const slide = document.createElement("div");
     slide.classList.add("swiper-slide");
